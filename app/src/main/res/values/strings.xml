@@ -1,0 +1,15 @@
+<resources>
+
+    <string name="app_name">Quote App</string>
+
+    <string name="title">Random Quote</string>
+
+    <string name="reload_button">Reload Quote</string>
+
+    <string name="error_message">Failed to load quote</string>
+
+    <string name="quote_format">"%1$s"</string>
+
+    <string name="author_prefix">- %1$s</string>
+
+</resources>
